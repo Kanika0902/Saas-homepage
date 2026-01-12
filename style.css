@@ -1,0 +1,95 @@
+body{
+  margin:0;
+  font-family:Segoe UI,sans-serif;
+  background:#f5f9ff;
+}
+
+/* HEADER */
+header{
+  background:#0f172a;
+  color:white;
+  padding:20px 80px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{font-size:26px;font-weight:bold;}
+
+nav a{
+  margin-left:20px;
+  color:white;
+  text-decoration:none;
+}
+
+.nav-btn{
+  background:#22c55e;
+  padding:8px 15px;
+  border-radius:6px;
+}
+
+/* HERO */
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:70px 80px;
+}
+
+.hero-text h1{
+  font-size:42px;
+  color:#0f172a;
+}
+
+.hero-text p{
+  margin:20px 0;
+  font-size:18px;
+  color:#444;
+}
+
+.hero-text button{
+  padding:12px 22px;
+  background:#22c55e;
+  border:none;
+  border-radius:6px;
+  color:white;
+  font-size:16px;
+}
+
+/* STATS */
+.stats{
+  background:#0f172a;
+  color:white;
+  display:flex;
+  justify-content:space-around;
+  padding:40px;
+}
+
+/* SERVICES */
+.services{
+  text-align:center;
+  padding:60px;
+}
+
+.service-box{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  margin-top:40px;
+}
+
+.service{
+  background:white;
+  padding:30px;
+  width:220px;
+  border-radius:12px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+footer{
+  background:#0f172a;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
